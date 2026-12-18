@@ -82,5 +82,25 @@ file="data.py"
 print(f"Kiểm tra đây có phải là file csv không ? {file.endswith("csv")}")
 
 # 4. Biến đổi hoa/ thường
+print("=====4=====")
 text="hello World"
-print(f"")
+print(f"Before: {text} -> After: text.lower() = {text.lower()}")
+print(f"Before: {text} -> After: text.upper() = {text.upper()}")
+print(f"Before: {text} -> After: text.title() = {text.title()}")
+print(f"Before: {text} -> After: text.capitalize() = {text.capitalize()}")
+
+# 5. Kiểm tra loại kí tự
+print("=====5=====")
+print(f"Kiểm tra toàn số, \"123\".isdigit() = {"123".isdigit()}")
+print(f"Kiểm tra toàn chữ (không có khoảng trắng), \"abc\".isalpha() = {"abc".isalpha()}")
+print(f"Kiểm tra toàn chữ hoặc số, \"123abc\".isalnum() = {"123abc".isalnum()}")
+print(f"Kiểm tra toàn khỏang trắng, \"    \".isspace() = {"  ".isspace()}")
+print(f"Kiểm tra toàn chữ thường, \"hello word\".islower() = {"hello world".islower()}")
+print(f"Kiểm tra toàn chữ hoa, \"HELLO WORLD\".isupper() = {"HELLO WORLD".isupper()}")
+
+# 6. Đổi qua lại giữa các kí tự với bảng mã ASCII
+print("=====6=====")
+print(ord("a"))
+print(ord("a") - ord("c"))
+print(chr(65))
+print(chr(ord("a")+2))
